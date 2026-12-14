@@ -1,6 +1,6 @@
 # Example proposal: Move Nextflow to Adopt
 
-> Fictional example. Example Lab, its people, results and numbers are invented. It shows how the [team technology agreement](https://github.com/cloud-platform-core/tl-guidelines/blob/main/agreement.md) works once something has been built.
+> Fictional example. Example Lab, its people, results and numbers are invented. It shows how the [team technology agreement](https://github.com/tre-platform-core/cpc-tl-guidelines/blob/main/agreement.md) works once something has been built.
 
 | Field | Value |
 | --- | --- |

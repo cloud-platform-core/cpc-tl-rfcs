@@ -1,6 +1,6 @@
 # Lightweight RFCs: a worked demo
 
-**State:** worked example. Part of [how technical decisions flow](https://github.com/tre-platform-core).
+**State:** worked example. Part of [how technical decisions flow](https://github.com/cloud-platform-core).
 
 This repository shows one way to lead technical work: write down significant decisions as short RFCs (requests for comments), then hand the build to engineers or contractors as a spec with testable acceptance criteria.
 
@@ -74,7 +74,7 @@ A proposal is shorter than an RFC. It moves an existing decision forward using e
 | --- | --- |
 | [Move Nextflow to Adopt](proposals/example-nextflow-to-adopt.md) | In review (fictional) |
 
-Also: [How we build](https://github.com/tre-platform-core/cpc-tl-guidelines/blob/main/how-we-build.md), from requirement to release, and the [technology agreement](https://github.com/tre-platform-core/cpc-tl-guidelines/blob/main/agreement.md) that records where decisions land.
+Also: [How we build](https://github.com/cloud-platform-core/cpc-tl-guidelines/blob/main/how-we-build.md), from requirement to release, and the [technology agreement](https://github.com/cloud-platform-core/cpc-tl-guidelines/blob/main/agreement.md) that records where decisions land.
 
 ## Sources
 
